@@ -1,0 +1,6 @@
+{
+  "place": "none",
+  "title": "Flow",
+  "overlay": { "kind": "dialog", "width": 1, "height": 1, "frame": "none" },
+  "palette": [{ "title": "Flow as an overlay (map only)", "command": "mod.open", "args": { "name": "flow" }, "words": "flow diagram graph map agents sessions" }]
+}

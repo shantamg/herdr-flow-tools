@@ -1,0 +1,20 @@
+{
+  "id": "root", "type": "row",
+  "children": [
+    {
+      "id": "flow-side", "type": "column", "size": {"px": 480},
+      "min": 240, "resizable": true,
+      "children": [
+        {
+          "id": "flow-facts", "type": "block", "size": {"px": 80},
+          "content": {"mod": "flow", "props": {"part": "strip", "lights": false}}
+        },
+        {"id": "flow-term", "type": "block", "content": {"agent": "focused"}}
+      ]
+    },
+    {
+      "id": "flow-map", "type": "block", "size": {"weight": 1}, "min": 320,
+      "content": {"mod": "flow"}
+    }
+  ]
+}

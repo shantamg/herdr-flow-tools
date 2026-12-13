@@ -1,0 +1,6 @@
+{
+  "place": "none",
+  "title": "Flow",
+  "overlay": { "kind": "popup", "width": 1, "height": 1, "frame": "none" },
+  "palette": [{ "title": "Flow: map of machines, spaces and agents, with a terminal beside it", "command": "mod.open", "args": { "name": "flow-open" }, "words": "flow diagram graph map agents sessions layout" }]
+}
